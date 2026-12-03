@@ -89,7 +89,7 @@ If you find this repository useful, please consider citing our work:
       author={Rongxin Huang and Guangfeng Lin and Zhirong Li},
       year={2026},
       journal={IEEE Transactions on Instrumentation and Measurement},
-      note={Submitted for publication},
+      note={accept},
       primaryClass={cs.CV}}
 }
 ```
